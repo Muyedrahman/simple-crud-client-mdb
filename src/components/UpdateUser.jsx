@@ -34,8 +34,9 @@ const UpdateUser = () => {
 
 
     return (
-      <div>
+      <div >
         <h2> Edit a User</h2>
+        
         <form onSubmit={handleUpdateUser}>
           <input type="text" name="name" id="" defaultValue={user.name} />
           <br />
